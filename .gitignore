@@ -1,0 +1,35 @@
+# Build output
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.a
+*.eep
+*.lst
+
+# Arduino IDE / CLI
+.vscode/
+.idea/
+*.code-workspace
+sketch.json
+.arduino15/
+
+# Credentials and local configuration (copy secrets.example.h to secrets.h)
+secrets.h
+**/secrets.h
+*.pem
+*.key
+.env
+
+# Logs and local data
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+analysis/output/
